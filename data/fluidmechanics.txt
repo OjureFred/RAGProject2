@@ -1,0 +1,882 @@
+Fluid Mechanics - Comprehensive Study Notes
+These notes provide a concise but comprehensive introduction to fluid mechanics suitable for engineering and science students.
+ 
+1. Introduction
+Fluid mechanics is the branch of mechanics that studies fluids (liquids and gases) at rest and in motion. Applications include hydraulic systems, aircraft, pipelines, pumps, turbines, HVAC systems, ships, and biomedical engineering.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Fluid mechanics is the branch of mechanics that studies fluids (liquids and gases) at rest and in motion. Applications include hydraulic systems, aircraft, pipelines, pumps, turbines, HVAC systems, ships, and biomedical engineering.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Fluid mechanics is the branch of mechanics that studies fluids (liquids and gases) at rest and in motion. Applications include hydraulic systems, aircraft, pipelines, pumps, turbines, HVAC systems, ships, and biomedical engineering.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Fluid mechanics is the branch of mechanics that studies fluids (liquids and gases) at rest and in motion. Applications include hydraulic systems, aircraft, pipelines, pumps, turbines, HVAC systems, ships, and biomedical engineering.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Fluid mechanics is the branch of mechanics that studies fluids (liquids and gases) at rest and in motion. Applications include hydraulic systems, aircraft, pipelines, pumps, turbines, HVAC systems, ships, and biomedical engineering.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+ 
+2. Properties of Fluids
+Density, specific weight, specific gravity, viscosity, compressibility, vapor pressure and surface tension determine fluid behavior.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Density, specific weight, specific gravity, viscosity, compressibility, vapor pressure and surface tension determine fluid behavior.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Density, specific weight, specific gravity, viscosity, compressibility, vapor pressure and surface tension determine fluid behavior.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Density, specific weight, specific gravity, viscosity, compressibility, vapor pressure and surface tension determine fluid behavior.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Density, specific weight, specific gravity, viscosity, compressibility, vapor pressure and surface tension determine fluid behavior.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+ 
+3. Fluid Statics
+Pressure in a static fluid acts equally in all directions. Hydrostatic pressure is p = ρgh. Pascal's law and buoyancy are key concepts.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Pressure in a static fluid acts equally in all directions. Hydrostatic pressure is p = ρgh. Pascal's law and buoyancy are key concepts.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Pressure in a static fluid acts equally in all directions. Hydrostatic pressure is p = ρgh. Pascal's law and buoyancy are key concepts.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Pressure in a static fluid acts equally in all directions. Hydrostatic pressure is p = ρgh. Pascal's law and buoyancy are key concepts.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Pressure in a static fluid acts equally in all directions. Hydrostatic pressure is p = ρgh. Pascal's law and buoyancy are key concepts.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+ 
+4. Pressure Measurement
+Manometers, Bourdon gauges, piezometers and pressure transducers are common measuring devices.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Manometers, Bourdon gauges, piezometers and pressure transducers are common measuring devices.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Manometers, Bourdon gauges, piezometers and pressure transducers are common measuring devices.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Manometers, Bourdon gauges, piezometers and pressure transducers are common measuring devices.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Manometers, Bourdon gauges, piezometers and pressure transducers are common measuring devices.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+ 
+5. Buoyancy
+Archimedes' principle states that the buoyant force equals the weight of displaced fluid.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Archimedes' principle states that the buoyant force equals the weight of displaced fluid.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Archimedes' principle states that the buoyant force equals the weight of displaced fluid.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Archimedes' principle states that the buoyant force equals the weight of displaced fluid.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Archimedes' principle states that the buoyant force equals the weight of displaced fluid.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+ 
+6. Fluid Kinematics
+Describes fluid motion without considering forces. Concepts include streamlines, pathlines, velocity fields and acceleration.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Describes fluid motion without considering forces. Concepts include streamlines, pathlines, velocity fields and acceleration.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Describes fluid motion without considering forces. Concepts include streamlines, pathlines, velocity fields and acceleration.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Describes fluid motion without considering forces. Concepts include streamlines, pathlines, velocity fields and acceleration.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Describes fluid motion without considering forces. Concepts include streamlines, pathlines, velocity fields and acceleration.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+ 
+7. Fluid Dynamics
+Studies forces causing motion. Newton's second law leads to Euler's and Navier–Stokes equations.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Studies forces causing motion. Newton's second law leads to Euler's and Navier–Stokes equations.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Studies forces causing motion. Newton's second law leads to Euler's and Navier–Stokes equations.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Studies forces causing motion. Newton's second law leads to Euler's and Navier–Stokes equations.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Studies forces causing motion. Newton's second law leads to Euler's and Navier–Stokes equations.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+ 
+8. Continuity Equation
+Mass is conserved. For incompressible flow: A1V1=A2V2.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Mass is conserved. For incompressible flow: A1V1=A2V2.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Mass is conserved. For incompressible flow: A1V1=A2V2.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Mass is conserved. For incompressible flow: A1V1=A2V2.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Mass is conserved. For incompressible flow: A1V1=A2V2.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+ 
+9. Bernoulli Equation
+P/ρg + V²/2g + z = constant along a streamline for ideal flow.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+P/ρg + V²/2g + z = constant along a streamline for ideal flow.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+P/ρg + V²/2g + z = constant along a streamline for ideal flow.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+P/ρg + V²/2g + z = constant along a streamline for ideal flow.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+P/ρg + V²/2g + z = constant along a streamline for ideal flow.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+ 
+10. Momentum Equation
+Used to calculate forces in nozzles, bends, jets and pipe systems.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Used to calculate forces in nozzles, bends, jets and pipe systems.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Used to calculate forces in nozzles, bends, jets and pipe systems.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Used to calculate forces in nozzles, bends, jets and pipe systems.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Used to calculate forces in nozzles, bends, jets and pipe systems.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+ 
+11. Laminar and Turbulent Flow
+Reynolds number determines flow regime. Laminar: Re<2000, Transitional: 2000–4000, Turbulent: >4000.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Reynolds number determines flow regime. Laminar: Re<2000, Transitional: 2000–4000, Turbulent: >4000.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Reynolds number determines flow regime. Laminar: Re<2000, Transitional: 2000–4000, Turbulent: >4000.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Reynolds number determines flow regime. Laminar: Re<2000, Transitional: 2000–4000, Turbulent: >4000.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Reynolds number determines flow regime. Laminar: Re<2000, Transitional: 2000–4000, Turbulent: >4000.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+ 
+12. Pipe Flow
+Major losses are calculated using Darcy–Weisbach equation. Minor losses occur at fittings and valves.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Major losses are calculated using Darcy–Weisbach equation. Minor losses occur at fittings and valves.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Major losses are calculated using Darcy–Weisbach equation. Minor losses occur at fittings and valves.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Major losses are calculated using Darcy–Weisbach equation. Minor losses occur at fittings and valves.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Major losses are calculated using Darcy–Weisbach equation. Minor losses occur at fittings and valves.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+ 
+13. Boundary Layer
+Velocity changes from zero at the wall to free-stream value. Separation increases drag.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Velocity changes from zero at the wall to free-stream value. Separation increases drag.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Velocity changes from zero at the wall to free-stream value. Separation increases drag.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Velocity changes from zero at the wall to free-stream value. Separation increases drag.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Velocity changes from zero at the wall to free-stream value. Separation increases drag.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+ 
+14. Dimensional Analysis
+Buckingham π theorem reduces variables and supports model testing.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Buckingham π theorem reduces variables and supports model testing.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Buckingham π theorem reduces variables and supports model testing.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Buckingham π theorem reduces variables and supports model testing.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Buckingham π theorem reduces variables and supports model testing.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+ 
+15. Pumps
+Centrifugal and positive-displacement pumps convert mechanical energy into fluid energy.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Centrifugal and positive-displacement pumps convert mechanical energy into fluid energy.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Centrifugal and positive-displacement pumps convert mechanical energy into fluid energy.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Centrifugal and positive-displacement pumps convert mechanical energy into fluid energy.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Centrifugal and positive-displacement pumps convert mechanical energy into fluid energy.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+ 
+16. Turbines
+Impulse and reaction turbines convert fluid energy into mechanical power.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Impulse and reaction turbines convert fluid energy into mechanical power.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Impulse and reaction turbines convert fluid energy into mechanical power.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Impulse and reaction turbines convert fluid energy into mechanical power.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Impulse and reaction turbines convert fluid energy into mechanical power.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+ 
+17. Open Channel Flow
+Flow with a free surface. Manning equation estimates discharge.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Flow with a free surface. Manning equation estimates discharge.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Flow with a free surface. Manning equation estimates discharge.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Flow with a free surface. Manning equation estimates discharge.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Flow with a free surface. Manning equation estimates discharge.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+ 
+18. Compressible Flow
+Mach number classifies subsonic, transonic, supersonic and hypersonic flow.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Mach number classifies subsonic, transonic, supersonic and hypersonic flow.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Mach number classifies subsonic, transonic, supersonic and hypersonic flow.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Mach number classifies subsonic, transonic, supersonic and hypersonic flow.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Mach number classifies subsonic, transonic, supersonic and hypersonic flow.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+ 
+19. Worked Examples
+Example: Water flows through a pipe reducing from 100 mm to 50 mm diameter. Using continuity, velocity quadruples when incompressible. Example: Pressure 5 m below water surface = ρgh = 1000×9.81×5 ≈ 49.1 kPa gauge.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Example: Water flows through a pipe reducing from 100 mm to 50 mm diameter. Using continuity, velocity quadruples when incompressible. Example: Pressure 5 m below water surface = ρgh = 1000×9.81×5 ≈ 49.1 kPa gauge.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Example: Water flows through a pipe reducing from 100 mm to 50 mm diameter. Using continuity, velocity quadruples when incompressible. Example: Pressure 5 m below water surface = ρgh = 1000×9.81×5 ≈ 49.1 kPa gauge.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Example: Water flows through a pipe reducing from 100 mm to 50 mm diameter. Using continuity, velocity quadruples when incompressible. Example: Pressure 5 m below water surface = ρgh = 1000×9.81×5 ≈ 49.1 kPa gauge.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Example: Water flows through a pipe reducing from 100 mm to 50 mm diameter. Using continuity, velocity quadruples when incompressible. Example: Pressure 5 m below water surface = ρgh = 1000×9.81×5 ≈ 49.1 kPa gauge.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+ 
+20. Summary
+Key equations:
+ρ=m/V
+SG=ρ/ρwater
+p=ρgh
+A1V1=A2V2
+Bernoulli: P/ρg+V²/2g+z=C
+Re=ρVD/μ
+Darcy head loss: hf=f(L/D)V²/(2g).
+Always use SI units and check assumptions before applying equations.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Key equations:
+ρ=m/V
+SG=ρ/ρwater
+p=ρgh
+A1V1=A2V2
+Bernoulli: P/ρg+V²/2g+z=C
+Re=ρVD/μ
+Darcy head loss: hf=f(L/D)V²/(2g).
+Always use SI units and check assumptions before applying equations.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Key equations:
+ρ=m/V
+SG=ρ/ρwater
+p=ρgh
+A1V1=A2V2
+Bernoulli: P/ρg+V²/2g+z=C
+Re=ρVD/μ
+Darcy head loss: hf=f(L/D)V²/(2g).
+Always use SI units and check assumptions before applying equations.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Key equations:
+ρ=m/V
+SG=ρ/ρwater
+p=ρgh
+A1V1=A2V2
+Bernoulli: P/ρg+V²/2g+z=C
+Re=ρVD/μ
+Darcy head loss: hf=f(L/D)V²/(2g).
+Always use SI units and check assumptions before applying equations.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.
+Key equations:
+ρ=m/V
+SG=ρ/ρwater
+p=ρgh
+A1V1=A2V2
+Bernoulli: P/ρg+V²/2g+z=C
+Re=ρVD/μ
+Darcy head loss: hf=f(L/D)V²/(2g).
+Always use SI units and check assumptions before applying equations.
+
+Key Learning Points:
+• Understand definitions and physical meaning.
+• Derive equations where appropriate.
+• Draw pressure, velocity and streamline diagrams.
+• Solve numerical examples.
+• Relate theory to engineering applications such as water supply, aircraft, turbines and pumps.

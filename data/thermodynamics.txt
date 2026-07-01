@@ -1,0 +1,419 @@
+Chapter 1: Introduction
+Thermodynamics is the study of energy, heat, work, and their transformations. It explains how energy moves between systems and surroundings and provides principles used in engineering, chemistry, physics, and biology.
+
+Key terms:
+• System, surroundings, boundary
+• Closed, open, isolated systems
+• State, process, cycle
+• Equilibrium
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Thermodynamics is the study of energy, heat, work, and their transformations. It explains how energy moves between systems and surroundings and provides principles used in engineering, chemistry, physics, and biology.
+
+Key terms:
+• System, surroundings, boundary
+• Closed, open, isolated systems
+• State, process, cycle
+• Equilibrium
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Thermodynamics is the study of energy, heat, work, and their transformations. It explains how energy moves between systems and surroundings and provides principles used in engineering, chemistry, physics, and biology.
+
+Key terms:
+• System, surroundings, boundary
+• Closed, open, isolated systems
+• State, process, cycle
+• Equilibrium
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Thermodynamics is the study of energy, heat, work, and their transformations. It explains how energy moves between systems and surroundings and provides principles used in engineering, chemistry, physics, and biology.
+
+Key terms:
+• System, surroundings, boundary
+• Closed, open, isolated systems
+• State, process, cycle
+• Equilibrium
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+ 
+Chapter 2: Basic Concepts
+Extensive properties depend on the amount of matter (mass, volume, energy). Intensive properties do not (temperature, pressure, density). State variables define the condition of a system.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Extensive properties depend on the amount of matter (mass, volume, energy). Intensive properties do not (temperature, pressure, density). State variables define the condition of a system.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Extensive properties depend on the amount of matter (mass, volume, energy). Intensive properties do not (temperature, pressure, density). State variables define the condition of a system.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Extensive properties depend on the amount of matter (mass, volume, energy). Intensive properties do not (temperature, pressure, density). State variables define the condition of a system.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+ 
+Chapter 3: Temperature and Zeroth Law
+The Zeroth Law states that if two systems are each in thermal equilibrium with a third system, they are in equilibrium with each other. This establishes temperature as a measurable property.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+The Zeroth Law states that if two systems are each in thermal equilibrium with a third system, they are in equilibrium with each other. This establishes temperature as a measurable property.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+The Zeroth Law states that if two systems are each in thermal equilibrium with a third system, they are in equilibrium with each other. This establishes temperature as a measurable property.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+The Zeroth Law states that if two systems are each in thermal equilibrium with a third system, they are in equilibrium with each other. This establishes temperature as a measurable property.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+ 
+Chapter 4: First Law
+Energy cannot be created or destroyed. For a closed system: ΔU = Q − W. Internal energy changes because of heat transfer and work interactions.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Energy cannot be created or destroyed. For a closed system: ΔU = Q − W. Internal energy changes because of heat transfer and work interactions.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Energy cannot be created or destroyed. For a closed system: ΔU = Q − W. Internal energy changes because of heat transfer and work interactions.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Energy cannot be created or destroyed. For a closed system: ΔU = Q − W. Internal energy changes because of heat transfer and work interactions.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+ 
+Chapter 5: Work and Heat
+Heat is energy transferred because of temperature difference. Work is energy transferred by force acting through a distance or other generalized forces.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Heat is energy transferred because of temperature difference. Work is energy transferred by force acting through a distance or other generalized forces.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Heat is energy transferred because of temperature difference. Work is energy transferred by force acting through a distance or other generalized forces.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Heat is energy transferred because of temperature difference. Work is energy transferred by force acting through a distance or other generalized forces.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+ 
+Chapter 6: Properties of Pure Substances
+Pure substances may exist as solids, liquids, vapors, or mixtures. Saturation temperature and pressure define phase change conditions.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Pure substances may exist as solids, liquids, vapors, or mixtures. Saturation temperature and pressure define phase change conditions.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Pure substances may exist as solids, liquids, vapors, or mixtures. Saturation temperature and pressure define phase change conditions.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Pure substances may exist as solids, liquids, vapors, or mixtures. Saturation temperature and pressure define phase change conditions.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+ 
+Chapter 7: Second Law
+Heat naturally flows from hot to cold. No heat engine can convert all heat into work. Kelvin–Planck and Clausius statements are equivalent.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Heat naturally flows from hot to cold. No heat engine can convert all heat into work. Kelvin–Planck and Clausius statements are equivalent.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Heat naturally flows from hot to cold. No heat engine can convert all heat into work. Kelvin–Planck and Clausius statements are equivalent.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Heat naturally flows from hot to cold. No heat engine can convert all heat into work. Kelvin–Planck and Clausius statements are equivalent.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+ 
+Chapter 8: Entropy
+Entropy measures energy dispersal or disorder. For a reversible process, dS = δQrev/T. Entropy generation indicates irreversibility.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Entropy measures energy dispersal or disorder. For a reversible process, dS = δQrev/T. Entropy generation indicates irreversibility.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Entropy measures energy dispersal or disorder. For a reversible process, dS = δQrev/T. Entropy generation indicates irreversibility.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Entropy measures energy dispersal or disorder. For a reversible process, dS = δQrev/T. Entropy generation indicates irreversibility.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+ 
+Chapter 9: Thermodynamic Cycles
+A cycle returns a system to its original state. Net work equals net heat over one cycle.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+A cycle returns a system to its original state. Net work equals net heat over one cycle.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+A cycle returns a system to its original state. Net work equals net heat over one cycle.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+A cycle returns a system to its original state. Net work equals net heat over one cycle.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+ 
+Chapter 10: Heat Engines
+Efficiency = Wout/Qin. Carnot efficiency = 1 − Tc/Th and represents the maximum possible efficiency.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Efficiency = Wout/Qin. Carnot efficiency = 1 − Tc/Th and represents the maximum possible efficiency.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Efficiency = Wout/Qin. Carnot efficiency = 1 − Tc/Th and represents the maximum possible efficiency.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Efficiency = Wout/Qin. Carnot efficiency = 1 − Tc/Th and represents the maximum possible efficiency.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+ 
+Chapter 11: Refrigeration
+Coefficient of Performance (COP): Refrigerator = QL/Win; Heat Pump = QH/Win.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Coefficient of Performance (COP): Refrigerator = QL/Win; Heat Pump = QH/Win.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Coefficient of Performance (COP): Refrigerator = QL/Win; Heat Pump = QH/Win.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Coefficient of Performance (COP): Refrigerator = QL/Win; Heat Pump = QH/Win.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+ 
+Chapter 12: Gas Power Cycles
+Otto, Diesel, and Brayton cycles model gasoline engines, diesel engines, and gas turbines respectively.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Otto, Diesel, and Brayton cycles model gasoline engines, diesel engines, and gas turbines respectively.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Otto, Diesel, and Brayton cycles model gasoline engines, diesel engines, and gas turbines respectively.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Otto, Diesel, and Brayton cycles model gasoline engines, diesel engines, and gas turbines respectively.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+ 
+Chapter 13: Vapor Power Cycles
+The Rankine cycle is the foundation of steam power plants. Superheating and regeneration improve efficiency.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+The Rankine cycle is the foundation of steam power plants. Superheating and regeneration improve efficiency.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+The Rankine cycle is the foundation of steam power plants. Superheating and regeneration improve efficiency.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+The Rankine cycle is the foundation of steam power plants. Superheating and regeneration improve efficiency.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+ 
+Chapter 14: Psychrometrics
+Study of moist air. Important properties include relative humidity, humidity ratio, dew point, and wet-bulb temperature.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Study of moist air. Important properties include relative humidity, humidity ratio, dew point, and wet-bulb temperature.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Study of moist air. Important properties include relative humidity, humidity ratio, dew point, and wet-bulb temperature.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Study of moist air. Important properties include relative humidity, humidity ratio, dew point, and wet-bulb temperature.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+ 
+Chapter 15: Heat Transfer Basics
+Heat transfer occurs by conduction, convection, and radiation. Thermodynamics predicts the amount of energy exchanged while heat transfer analyzes the rate.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Heat transfer occurs by conduction, convection, and radiation. Thermodynamics predicts the amount of energy exchanged while heat transfer analyzes the rate.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Heat transfer occurs by conduction, convection, and radiation. Thermodynamics predicts the amount of energy exchanged while heat transfer analyzes the rate.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Heat transfer occurs by conduction, convection, and radiation. Thermodynamics predicts the amount of energy exchanged while heat transfer analyzes the rate.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+ 
+Chapter 16: Combustion
+Combustion converts chemical energy into thermal energy. Air-fuel ratio and heating value are important design parameters.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Combustion converts chemical energy into thermal energy. Air-fuel ratio and heating value are important design parameters.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Combustion converts chemical energy into thermal energy. Air-fuel ratio and heating value are important design parameters.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Combustion converts chemical energy into thermal energy. Air-fuel ratio and heating value are important design parameters.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+ 
+Chapter 17: Exergy
+Exergy is the maximum useful work obtainable as a system reaches equilibrium with its environment.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Exergy is the maximum useful work obtainable as a system reaches equilibrium with its environment.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Exergy is the maximum useful work obtainable as a system reaches equilibrium with its environment.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Exergy is the maximum useful work obtainable as a system reaches equilibrium with its environment.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+ 
+Chapter 18: Applications
+Applications include power plants, refrigeration, HVAC, automobiles, aerospace, manufacturing, renewable energy, and biological systems.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Applications include power plants, refrigeration, HVAC, automobiles, aerospace, manufacturing, renewable energy, and biological systems.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Applications include power plants, refrigeration, HVAC, automobiles, aerospace, manufacturing, renewable energy, and biological systems.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Applications include power plants, refrigeration, HVAC, automobiles, aerospace, manufacturing, renewable energy, and biological systems.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+ 
+Chapter 19: Solved Examples
+Example: A gas receives 500 kJ of heat and performs 200 kJ of work. ΔU = 500 − 200 = 300 kJ.
+Example: A Carnot engine operating between 600 K and 300 K has efficiency = 1 − 300/600 = 50%.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Example: A gas receives 500 kJ of heat and performs 200 kJ of work. ΔU = 500 − 200 = 300 kJ.
+Example: A Carnot engine operating between 600 K and 300 K has efficiency = 1 − 300/600 = 50%.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Example: A gas receives 500 kJ of heat and performs 200 kJ of work. ΔU = 500 − 200 = 300 kJ.
+Example: A Carnot engine operating between 600 K and 300 K has efficiency = 1 − 300/600 = 50%.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Example: A gas receives 500 kJ of heat and performs 200 kJ of work. ΔU = 500 − 200 = 300 kJ.
+Example: A Carnot engine operating between 600 K and 300 K has efficiency = 1 − 300/600 = 50%.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+ 
+Chapter 20: Summary & Formula Sheet
+Important formulas:
+ΔU=Q−W
+η=Wout/Qin
+COPR=QL/Win
+COPHP=QH/Win
+ηCarnot=1−Tc/Th
+PV=nRT
+Sgen≥0
+Remember to use absolute temperature (Kelvin) in thermodynamic equations.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Important formulas:
+ΔU=Q−W
+η=Wout/Qin
+COPR=QL/Win
+COPHP=QH/Win
+ηCarnot=1−Tc/Th
+PV=nRT
+Sgen≥0
+Remember to use absolute temperature (Kelvin) in thermodynamic equations.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Important formulas:
+ΔU=Q−W
+η=Wout/Qin
+COPR=QL/Win
+COPHP=QH/Win
+ηCarnot=1−Tc/Th
+PV=nRT
+Sgen≥0
+Remember to use absolute temperature (Kelvin) in thermodynamic equations.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
+Important formulas:
+ΔU=Q−W
+η=Wout/Qin
+COPR=QL/Win
+COPHP=QH/Win
+ηCarnot=1−Tc/Th
+PV=nRT
+Sgen≥0
+Remember to use absolute temperature (Kelvin) in thermodynamic equations.
+
+Study Notes:
+Understand definitions, derive equations where appropriate, draw diagrams such as P-V and T-S plots, and practice numerical problems to reinforce the concepts. Pay attention to units, assumptions, and the physical interpretation of each law.
